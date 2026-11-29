@@ -2,7 +2,7 @@ package ht.fds.mbds.moumni;
 
 import dev.langchain4j.data.embedding.Embedding;
 import dev.langchain4j.model.embedding.EmbeddingModel;
-import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
+//import dev.langchain4j.model.embedding.onnx.bgesmallenv15.BgeSmallEnV15EmbeddingModel;
 import dev.langchain4j.model.google.genai.GoogleGenAiEmbeddingModel;
 import dev.langchain4j.store.embedding.CosineSimilarity;
 
@@ -20,8 +20,8 @@ public class Test4Embeddings {
                 {"L'avocat défend son client.", "Je prépare une salade avec un avocat."}
         };
 
-        EmbeddingModel modeleLocal = new BgeSmallEnV15EmbeddingModel();
-        afficherSimilarites("BGE local", modeleLocal, couples);
+        //EmbeddingModel modeleLocal = new BgeSmallEnV15EmbeddingModel();
+        //afficherSimilarites("BGE local", modeleLocal, couples);
 
         afficherSimilarites("Google", creerModeleGoogle(), couples);
     }
