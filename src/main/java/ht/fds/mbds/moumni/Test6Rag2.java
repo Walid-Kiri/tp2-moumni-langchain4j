@@ -34,7 +34,7 @@ public class Test6Rag2 {
                 .build();
 
         // Phase 1 : charger le PDF depuis le dossier Téléchargements.
-        String nomDocument = System.getProperty("user.home") + "/Downloads/langchain4j.pdf";
+        String nomDocument = "langchain4j.pdf";
         Document document = FileSystemDocumentLoader.loadDocument(nomDocument);
 
         EmbeddingStore<TextSegment> embeddingStore = new InMemoryEmbeddingStore<>();
