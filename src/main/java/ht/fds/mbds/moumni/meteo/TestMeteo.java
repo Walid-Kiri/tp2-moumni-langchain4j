@@ -1,4 +1,4 @@
-package ht.fds.mbds.moumni;
+package ht.fds.mbds.moumni.meteo;
 
 public class TestMeteo {
 

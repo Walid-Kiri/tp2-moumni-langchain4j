@@ -4,6 +4,8 @@ import dev.langchain4j.memory.chat.MessageWindowChatMemory;
 import dev.langchain4j.model.chat.ChatModel;
 import dev.langchain4j.model.google.genai.GoogleGenAiChatModel;
 import dev.langchain4j.service.AiServices;
+import ht.fds.mbds.moumni.meteo.AssistantMeteo;
+import ht.fds.mbds.moumni.meteo.MeteoTool;
 
 import java.util.Scanner;
 
