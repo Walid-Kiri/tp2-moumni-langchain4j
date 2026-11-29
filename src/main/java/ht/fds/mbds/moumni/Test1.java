@@ -1,4 +1,4 @@
-package ht.fds.mdbs.moumni;
+package ht.fds.mbds.moumni;
 
 import dev.langchain4j.model.chat.ChatModel;
 import dev.langchain4j.model.google.genai.GoogleGenAiChatModel;
