@@ -40,9 +40,17 @@
             <artifactId>langchain4j-google-genai</artifactId>
         </dependency>
 
+        <!-- Modèle local utilisé pour compiler Test4Embeddings -->
         <dependency>
             <groupId>dev.langchain4j</groupId>
             <artifactId>langchain4j-embeddings-bge-small-en-v15</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Easy RAG pour Test5Rag1 -->
+        <dependency>
+            <groupId>dev.langchain4j</groupId>
+            <artifactId>langchain4j-easy-rag</artifactId>
         </dependency>
 
         <dependency>

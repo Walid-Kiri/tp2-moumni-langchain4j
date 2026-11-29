@@ -10,7 +10,7 @@ public class Test1 {
 
         ChatModel modele = GoogleGenAiChatModel.builder()
                 .apiKey(cle)
-                .modelName("gemini-3.5-flash")
+                .modelName("gemini-3.5-flash-lite")
                 .temperature(0.7)
                 .build();
 
@@ -32,5 +32,8 @@ public class Test1 {
         question = "Comment est-ce que je m'appelle ?";
         System.out.println("\nQuestion : " + question);
         System.out.println("Réponse : " + modele.chat(question));
+
+        String reponse = modele.chat("Comment s'appelle le chat de Pierre ?");
+        System.out.println(reponse);
     }
 }
