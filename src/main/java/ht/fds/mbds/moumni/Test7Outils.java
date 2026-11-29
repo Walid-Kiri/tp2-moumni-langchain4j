@@ -21,6 +21,8 @@ public class Test7Outils {
         ChatModel model = GoogleGenAiChatModel.builder()
                 .apiKey(llmKey)
                 .modelName("gemini-3.5-flash-lite")
+                .logRequests(true)
+                .logResponses(true)
                 .build();
 
         AssistantMeteo assistant = AiServices.builder(AssistantMeteo.class)
