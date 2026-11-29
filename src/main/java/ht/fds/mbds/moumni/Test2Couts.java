@@ -6,7 +6,7 @@ import dev.langchain4j.model.chat.response.ChatResponse;
 import dev.langchain4j.model.google.genai.GoogleGenAiChatModel;
 import dev.langchain4j.model.output.TokenUsage;
 
-public class Test2 {
+public class Test2Couts {
 
     public static void main(String[] args) {
         String cle = System.getenv("GEMINI_KEY");
